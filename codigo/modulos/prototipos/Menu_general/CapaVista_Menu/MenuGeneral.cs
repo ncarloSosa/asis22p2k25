@@ -31,5 +31,17 @@ namespace CapaVista_Menu
             CapaVista_Seguridad.frmBitacora bitacora = new CapaVista_Seguridad.frmBitacora();
             bitacora.ShowDialog();
         }
+
+        private void identificacionAlumnoToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            CapaVista_Seguridad.frmIdentificaAlum alum = new CapaVista_Seguridad.frmIdentificaAlum();
+            alum.ShowDialog();
+        }
+
+        private void catalogosToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            CapaVista_Seguridad.frmCatalogo catalogo = new CapaVista_Seguridad.frmCatalogo();
+            catalogo.ShowDialog();
+        }
     }
 }
